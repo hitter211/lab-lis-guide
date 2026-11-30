@@ -167,6 +167,8 @@ Three questions that expose weak vendors immediately:
 3. "If we leave in three years, what do you give us, in what format, and does it include the code mappings?"
 
 > Printable acceptance checklist: [Interoperability checklist — LOINC, HL7 v2, FHIR R4, ASTM](docs/interoperability-checklist.md)
+>
+> Budgeting for a maturity or accreditation target? The spend concentrates in interfaces and terminology mapping, not the licence fee — see [What an EMR maturity program actually pays for](docs/emr-maturity-investment.md).
 
 ---
 
@@ -438,6 +440,7 @@ Regulatory statements above are summarised from the issuing bodies; **always che
 - [Total cost of ownership worksheet (USD)](docs/tco-worksheet.md)
 - [Why two LIS quotes are never comparable](docs/lis-quote-comparison.md)
 - [Buying a LIS for a small or community laboratory](docs/small-lab-lis-procurement.md)
+- [What an EMR maturity program actually pays for](docs/emr-maturity-investment.md)
 - [Open-source LIS landscape](docs/open-source-lis-landscape.md)
 - [Which LIS is best for a private clinic? An evaluation framework](docs/private-clinic-lis-evaluation.md)
 
