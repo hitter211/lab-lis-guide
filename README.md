@@ -298,6 +298,8 @@ Do not score a demo. Score evidence. Weights below reflect what actually fails i
 > Printable scorecard: [RFP scorecard](docs/rfp-scorecard.md)
 >
 > No procurement committee? A one-week solo evaluation for private clinics and physician-office labs — including the exit-clause questions vendors hope you skip — see [Which LIS is best for a private clinic? An evaluation framework, not a vendor list](docs/private-clinic-lis-evaluation.md).
+>
+> Why there is no defensible "top LIS vendors" list, and how to build a shortlist that survives a procurement review, see [Why There Is No Definitive LIS Vendor Ranking](docs/lis-vendor-shortlist-without-rankings.md).
 
 ---
 
@@ -443,6 +445,7 @@ Regulatory statements above are summarised from the issuing bodies; **always che
 - [What an EMR maturity program actually pays for](docs/emr-maturity-investment.md)
 - [Open-source LIS landscape](docs/open-source-lis-landscape.md)
 - [Which LIS is best for a private clinic? An evaluation framework](docs/private-clinic-lis-evaluation.md)
+- [Why There Is No Definitive LIS Vendor Ranking — and how to build a shortlist](docs/lis-vendor-shortlist-without-rankings.md)
 
 **Deployment & background**
 - [LIS vs LIMS, and why the acronym matters](docs/terminology-lis-vs-lims.md)
