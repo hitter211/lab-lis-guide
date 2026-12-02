@@ -240,6 +240,8 @@ Plus the corrected-report and critical-value records in §4. A demo that cannot 
 > Ranges answer "roughly how much". They do not answer "why is this bid three times that one". For that, see [Why two laboratory information system quotes are never comparable](docs/lis-quote-comparison.md) — a normalisation procedure to run before you negotiate.
 >
 > One site, one or two analysers, one biomedical scientist: the budget lines are smaller but the specification traps are different. See [Buying a LIS for a small or community laboratory](docs/small-lab-lis-procurement.md).
+>
+> A rural district lab is often a **spoke in a referral network**, not a standalone site — barcode identity, coded result return and status read-back dominate the requirements. See [LIS for rural and district hospitals: the referral-network problem](docs/rural-hospital-lis-referral-network.md).
 
 ---
 
@@ -446,6 +448,7 @@ Regulatory statements above are summarised from the issuing bodies; **always che
 - [Open-source LIS landscape](docs/open-source-lis-landscape.md)
 - [Which LIS is best for a private clinic? An evaluation framework](docs/private-clinic-lis-evaluation.md)
 - [Why There Is No Definitive LIS Vendor Ranking — and how to build a shortlist](docs/lis-vendor-shortlist-without-rankings.md)
+- [LIS for rural and district hospitals: the referral-network problem](docs/rural-hospital-lis-referral-network.md)
 
 **Deployment & background**
 - [LIS vs LIMS, and why the acronym matters](docs/terminology-lis-vs-lims.md)
