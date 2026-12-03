@@ -143,7 +143,7 @@ For a LIS, the recurring evidence items are:
 - Version-controlled SOPs with approval workflow
 - Backup, restore testing, and downtime / business-continuity records
 
-> ISO 15189:2022 places these under information management, record control, and pre-/post-examination process requirements; CAP inspectors ask for the same artefacts in the room. See the [Inspector evidence checklist](docs/inspector-evidence-checklist.md).
+> ISO 15189:2022 places these under information management, record control, and pre-/post-examination process requirements; CAP inspectors ask for the same artefacts in the room. See the [Inspector evidence checklist](docs/inspector-evidence-checklist.md). To turn these into a testable tender specification, see [From clause to acceptance test: specifying a LIS that supports ISO 15189](docs/iso15189-lis-requirement-spec.md).
 
 ---
 
@@ -436,6 +436,7 @@ Regulatory statements above are summarised from the issuing bodies; **always che
 **Regulatory & evidence**
 - [Regulatory map — US, EU/UK, ISO 15189 world](docs/regulatory-map.md)
 - [Inspector evidence checklist](docs/inspector-evidence-checklist.md)
+- [From clause to acceptance test: specifying a LIS that supports ISO 15189](docs/iso15189-lis-requirement-spec.md)
 - [LIS downtime & disaster recovery — the six records](docs/lis-downtime-disaster-recovery.md)
 - [Interoperability checklist — LOINC, HL7 v2, FHIR R4, ASTM](docs/interoperability-checklist.md)
 
