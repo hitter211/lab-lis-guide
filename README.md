@@ -242,6 +242,8 @@ Plus the corrected-report and critical-value records in §4. A demo that cannot 
 > One site, one or two analysers, one biomedical scientist: the budget lines are smaller but the specification traps are different. See [Buying a LIS for a small or community laboratory](docs/small-lab-lis-procurement.md).
 >
 > A rural district lab is often a **spoke in a referral network**, not a standalone site — barcode identity, coded result return and status read-back dominate the requirements. See [LIS for rural and district hospitals: the referral-network problem](docs/rural-hospital-lis-referral-network.md).
+>
+> Once the bids are normalised, the next question is what to negotiate: scope baseline, payment milestones tied to acceptance, and validation priced as a line item. See [Negotiating the LIS contract: levers, payment milestones, and acceptance criteria](docs/lis-contract-negotiation-acceptance.md).
 
 ---
 
@@ -445,6 +447,7 @@ Regulatory statements above are summarised from the issuing bodies; **always che
 - [RFP vendor scorecard (100 points)](docs/rfp-scorecard.md)
 - [Total cost of ownership worksheet (USD)](docs/tco-worksheet.md)
 - [Why two LIS quotes are never comparable](docs/lis-quote-comparison.md)
+- [Negotiating the LIS contract: levers, payment milestones, and acceptance criteria](docs/lis-contract-negotiation-acceptance.md)
 - [Buying a LIS for a small or community laboratory](docs/small-lab-lis-procurement.md)
 - [What an EMR maturity program actually pays for](docs/emr-maturity-investment.md)
 - [Open-source LIS landscape](docs/open-source-lis-landscape.md)
@@ -464,6 +467,7 @@ Regulatory statements above are summarised from the issuing bodies; **always che
 | Date | Change |
 |---|---|
 | 2026-11-18 | First release: three-region regulatory map, interoperability stack, USD cost model, open-source comparison, RFP scorecard, low-resource deployment |
+| 2026-12-07 | Added contract-negotiation guide: scope baseline, acceptance-linked milestones, validation as a priced deliverable |
 | Next | Country-specific profiles (AU, UK, US, VN, PH); worked LOINC mapping example; validation document templates |
 
 ---
