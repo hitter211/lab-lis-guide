@@ -259,6 +259,8 @@ This is where guides written for US hospitals quietly fail. If you operate where
 - **Donor / programme reporting**: public-health networks often need indicator exports for PEPFAR, Global Fund, or national programmes — a reporting requirement that no generic feature list covers.
 
 > See [Offline & low-resource deployment](docs/offline-low-resource-deployment.md).
+>
+> Connectivity is one constraint; data residency and validation are the other two. If data cannot leave the facility and the bench cannot stop when the WAN stops, the topology question comes before the feature list. See [On-premise LIS deployment: data residency, validation, and six tests before go-live](docs/on-premise-lis-deployment-validation.md).
 
 ---
 
@@ -458,6 +460,7 @@ Regulatory statements above are summarised from the issuing bodies; **always che
 **Deployment & background**
 - [LIS vs LIMS, and why the acronym matters](docs/terminology-lis-vs-lims.md)
 - [Offline & low-resource deployment](docs/offline-low-resource-deployment.md)
+- [On-premise LIS deployment: data residency, validation, and six tests before go-live](docs/on-premise-lis-deployment-validation.md)
 - [Partner with us](docs/partner-with-us.md)
 
 ---
@@ -468,6 +471,7 @@ Regulatory statements above are summarised from the issuing bodies; **always che
 |---|---|
 | 2026-11-18 | First release: three-region regulatory map, interoperability stack, USD cost model, open-source comparison, RFP scorecard, low-resource deployment |
 | 2026-12-07 | Added contract-negotiation guide: scope baseline, acceptance-linked milestones, validation as a priced deliverable |
+| 2026-12-08 | Added on-premise deployment guide: residency tests, interface termination, CLIA validation ownership, six pre-signature tests, escrow and exit clauses |
 | Next | Country-specific profiles (AU, UK, US, VN, PH); worked LOINC mapping example; validation document templates |
 
 ---
