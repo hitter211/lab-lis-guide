@@ -244,6 +244,8 @@ Plus the corrected-report and critical-value records in §4. A demo that cannot 
 > A rural district lab is often a **spoke in a referral network**, not a standalone site — barcode identity, coded result return and status read-back dominate the requirements. See [LIS for rural and district hospitals: the referral-network problem](docs/rural-hospital-lis-referral-network.md).
 >
 > Once the bids are normalised, the next question is what to negotiate: scope baseline, payment milestones tied to acceptance, and validation priced as a line item. See [Negotiating the LIS contract: levers, payment milestones, and acceptance criteria](docs/lis-contract-negotiation-acceptance.md).
+>
+> Same features, buy or rent? A five-year cash-flow comparison of a perpetual licence against a subscription — including escalation, exit and re-validation cost — is in [Perpetual licence or subscription for a LIS: the five-year decision](docs/licence-model-perpetual-vs-subscription.md).
 
 ---
 
@@ -450,6 +452,7 @@ Regulatory statements above are summarised from the issuing bodies; **always che
 - [Total cost of ownership worksheet (USD)](docs/tco-worksheet.md)
 - [Why two LIS quotes are never comparable](docs/lis-quote-comparison.md)
 - [Negotiating the LIS contract: levers, payment milestones, and acceptance criteria](docs/lis-contract-negotiation-acceptance.md)
+- [Perpetual licence or subscription for a LIS: the five-year decision](docs/licence-model-perpetual-vs-subscription.md)
 - [Buying a LIS for a small or community laboratory](docs/small-lab-lis-procurement.md)
 - [What an EMR maturity program actually pays for](docs/emr-maturity-investment.md)
 - [Open-source LIS landscape](docs/open-source-lis-landscape.md)
@@ -472,6 +475,7 @@ Regulatory statements above are summarised from the issuing bodies; **always che
 | 2026-11-18 | First release: three-region regulatory map, interoperability stack, USD cost model, open-source comparison, RFP scorecard, low-resource deployment |
 | 2026-12-07 | Added contract-negotiation guide: scope baseline, acceptance-linked milestones, validation as a priced deliverable |
 | 2026-12-08 | Added on-premise deployment guide: residency tests, interface termination, CLIA validation ownership, six pre-signature tests, escrow and exit clauses |
+| 2026-12-09 | Added licence-model decision guide: perpetual vs subscription five-year ledger, escalation, exit and re-validation cost, five contract clauses |
 | Next | Country-specific profiles (AU, UK, US, VN, PH); worked LOINC mapping example; validation document templates |
 
 ---
