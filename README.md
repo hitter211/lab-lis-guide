@@ -213,6 +213,7 @@ An inspector does not ask whether your lab has good intentions. They ask to see 
 Plus the corrected-report and critical-value records in §4. A demo that cannot produce these on demand is not ready for an accredited lab.
 >
 > The other pack inspectors ask for is downtime & disaster-recovery documentation — see [LIS downtime and disaster recovery: the six records](docs/lis-downtime-disaster-recovery.md).
+> How to configure and actually run the QC and EQA modules: [Implementing IQC and EQA in a LIS](docs/implementing-iqc-and-eqa-in-a-lis.md).
 
 ---
 
@@ -444,6 +445,7 @@ Regulatory statements above are summarised from the issuing bodies; **always che
 - [Inspector evidence checklist](docs/inspector-evidence-checklist.md)
 - [From clause to acceptance test: specifying a LIS that supports ISO 15189](docs/iso15189-lis-requirement-spec.md)
 - [The accreditation runway: preparing your LIS for an ISO 15189 assessment](docs/iso15189-accreditation-runway.md)
+- [Implementing IQC and EQA in a LIS: from control lot to proficiency-test submission](docs/implementing-iqc-and-eqa-in-a-lis.md)
 - [LIS downtime & disaster recovery — the six records](docs/lis-downtime-disaster-recovery.md)
 - [Interoperability checklist — LOINC, HL7 v2, FHIR R4, ASTM](docs/interoperability-checklist.md)
 
@@ -476,6 +478,7 @@ Regulatory statements above are summarised from the issuing bodies; **always che
 | 2026-12-07 | Added contract-negotiation guide: scope baseline, acceptance-linked milestones, validation as a priced deliverable |
 | 2026-12-08 | Added on-premise deployment guide: residency tests, interface termination, CLIA validation ownership, six pre-signature tests, escrow and exit clauses |
 | 2026-12-09 | Added licence-model decision guide: perpetual vs subscription five-year ledger, escalation, exit and re-validation cost, five contract clauses |
+| 2026-12-10 | Added IQC/EQA implementation guide: control registry and targets, Westgard rule engine, release blocking, PT-equivalence rules, configuration/validation checklist |
 | Next | Country-specific profiles (AU, UK, US, VN, PH); worked LOINC mapping example; validation document templates |
 
 ---
