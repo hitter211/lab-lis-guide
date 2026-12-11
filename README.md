@@ -214,6 +214,7 @@ Plus the corrected-report and critical-value records in §4. A demo that cannot 
 >
 > The other pack inspectors ask for is downtime & disaster-recovery documentation — see [LIS downtime and disaster recovery: the six records](docs/lis-downtime-disaster-recovery.md).
 > How to configure and actually run the QC and EQA modules: [Implementing IQC and EQA in a LIS](docs/implementing-iqc-and-eqa-in-a-lis.md).
+> What the change record must show after every post-go-live update: [Change control in a LIS](docs/lis-change-control-documentation.md).
 
 ---
 
@@ -448,6 +449,7 @@ Regulatory statements above are summarised from the issuing bodies; **always che
 - [Implementing IQC and EQA in a LIS: from control lot to proficiency-test submission](docs/implementing-iqc-and-eqa-in-a-lis.md)
 - [LIS downtime & disaster recovery — the six records](docs/lis-downtime-disaster-recovery.md)
 - [Interoperability checklist — LOINC, HL7 v2, FHIR R4, ASTM](docs/interoperability-checklist.md)
+- [Change control in a LIS: the record an inspector asks for after every update](docs/lis-change-control-documentation.md)
 
 **Evaluation & cost**
 - [RFP vendor scorecard (100 points)](docs/rfp-scorecard.md)
@@ -479,6 +481,7 @@ Regulatory statements above are summarised from the issuing bodies; **always che
 | 2026-12-08 | Added on-premise deployment guide: residency tests, interface termination, CLIA validation ownership, six pre-signature tests, escrow and exit clauses |
 | 2026-12-09 | Added licence-model decision guide: perpetual vs subscription five-year ledger, escalation, exit and re-validation cost, five contract clauses |
 | 2026-12-10 | Added IQC/EQA implementation guide: control registry and targets, Westgard rule engine, release blocking, PT-equivalence rules, configuration/validation checklist |
+| 2026-12-11 | Added change-control guide: five change categories, ten record fields, six-step workflow, rollback and post-change verification, three recurring findings |
 | Next | Country-specific profiles (AU, UK, US, VN, PH); worked LOINC mapping example; validation document templates |
 
 ---
