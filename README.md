@@ -169,6 +169,8 @@ Three questions that expose weak vendors immediately:
 > Printable acceptance checklist: [Interoperability checklist — LOINC, HL7 v2, FHIR R4, ASTM](docs/interoperability-checklist.md)
 >
 > Budgeting for a maturity or accreditation target? The spend concentrates in interfaces and terminology mapping, not the licence fee — see [What an EMR maturity program actually pays for](docs/emr-maturity-investment.md).
+>
+> Once the budget question is settled, the next one is evidence: what the LIS must deliver at each maturity stage gate, and which findings fail on-site review — see [EHR maturity stages: a stage-gate evidence checklist for the LIS](docs/ehr-maturity-stage-gate-evidence.md).
 
 ---
 
@@ -452,6 +454,7 @@ Regulatory statements above are summarised from the issuing bodies; **always che
 - [Interoperability checklist — LOINC, HL7 v2, FHIR R4, ASTM](docs/interoperability-checklist.md)
 - [Change control in a LIS: the record an inspector asks for after every update](docs/lis-change-control-documentation.md)
 - [Designing and running a LIS downtime drill: scenarios, injects, observers and CAPA closure](docs/lis-downtime-drill-design-and-evaluation.md)
+- [EHR maturity stages: a stage-gate evidence checklist for the LIS](docs/ehr-maturity-stage-gate-evidence.md)
 
 **Evaluation & cost**
 - [RFP vendor scorecard (100 points)](docs/rfp-scorecard.md)
@@ -485,6 +488,7 @@ Regulatory statements above are summarised from the issuing bodies; **always che
 | 2026-12-10 | Added IQC/EQA implementation guide: control registry and targets, Westgard rule engine, release blocking, PT-equivalence rules, configuration/validation checklist |
 | 2026-12-11 | Added change-control guide: five change categories, ten record fields, six-step workflow, rollback and post-change verification, three recurring findings |
 | 2026-12-14 | Added downtime-drill design guide: four must-run scenarios, three-column script template, evaluation and corrective-action closure, five failure modes |
+| 2026-12-15 | Added EHR-maturity stage-gate guide: four evidence gates, three evidence families, six recurring findings, three sequencing rules |
 | Next | Country-specific profiles (AU, UK, US, VN, PH); worked LOINC mapping example; validation document templates |
 
 ---
