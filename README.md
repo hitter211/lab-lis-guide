@@ -218,6 +218,7 @@ Plus the corrected-report and critical-value records in §4. A demo that cannot 
 > How to configure and actually run the QC and EQA modules: [Implementing IQC and EQA in a LIS](docs/implementing-iqc-and-eqa-in-a-lis.md).
 > What the change record must show after every post-go-live update: [Change control in a LIS](docs/lis-change-control-documentation.md).
 > How to design, run and close a downtime drill — scenarios, injects, observers and CAPA closure: [Designing and running a LIS downtime drill](docs/lis-downtime-drill-design-and-evaluation.md).
+> What the IQC out-of-control record must contain and how to close it — fields, investigation workflow, patient-result impact and tamper-evident e-records: [The IQC out-of-control record](docs/iqc-out-of-control-record.md).
 
 ---
 
@@ -455,6 +456,7 @@ Regulatory statements above are summarised from the issuing bodies; **always che
 - [Change control in a LIS: the record an inspector asks for after every update](docs/lis-change-control-documentation.md)
 - [Designing and running a LIS downtime drill: scenarios, injects, observers and CAPA closure](docs/lis-downtime-drill-design-and-evaluation.md)
 - [EHR maturity stages: a stage-gate evidence checklist for the LIS](docs/ehr-maturity-stage-gate-evidence.md)
+- [The IQC out-of-control record: what an inspector expects and how to close it](docs/iqc-out-of-control-record.md)
 
 **Evaluation & cost**
 - [RFP vendor scorecard (100 points)](docs/rfp-scorecard.md)
@@ -489,6 +491,7 @@ Regulatory statements above are summarised from the issuing bodies; **always che
 | 2026-12-11 | Added change-control guide: five change categories, ten record fields, six-step workflow, rollback and post-change verification, three recurring findings |
 | 2026-12-14 | Added downtime-drill design guide: four must-run scenarios, three-column script template, evaluation and corrective-action closure, five failure modes |
 | 2026-12-15 | Added EHR-maturity stage-gate guide: four evidence gates, three evidence families, six recurring findings, three sequencing rules |
+| 2026-12-16 | Added IQC out-of-control record guide: required fields, investigation-to-closure workflow, patient-result impact assessment, tamper-evident e-records |
 | Next | Country-specific profiles (AU, UK, US, VN, PH); worked LOINC mapping example; validation document templates |
 
 ---
