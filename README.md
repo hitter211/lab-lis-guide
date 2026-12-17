@@ -314,6 +314,8 @@ Do not score a demo. Score evidence. Weights below reflect what actually fails i
 > No procurement committee? A one-week solo evaluation for private clinics and physician-office labs — including the exit-clause questions vendors hope you skip — see [Which LIS is best for a private clinic? An evaluation framework, not a vendor list](docs/private-clinic-lis-evaluation.md).
 >
 > Why there is no defensible "top LIS vendors" list, and how to build a shortlist that survives a procurement review, see [Why There Is No Definitive LIS Vendor Ranking](docs/lis-vendor-shortlist-without-rankings.md).
+>
+> Before you score anything, the specification itself decides who can compete: seven blocks, testable pass/fail wording, and six exclusionary patterns to avoid — see [Writing a Vendor-Neutral LIS Tender Specification](docs/vendor-neutral-lis-tender-specification.md).
 
 ---
 
@@ -469,6 +471,7 @@ Regulatory statements above are summarised from the issuing bodies; **always che
 - [Open-source LIS landscape](docs/open-source-lis-landscape.md)
 - [Which LIS is best for a private clinic? An evaluation framework](docs/private-clinic-lis-evaluation.md)
 - [Why There Is No Definitive LIS Vendor Ranking — and how to build a shortlist](docs/lis-vendor-shortlist-without-rankings.md)
+- [Writing a vendor-neutral LIS tender specification: testable requirements without locking the field](docs/vendor-neutral-lis-tender-specification.md)
 - [LIS for rural and district hospitals: the referral-network problem](docs/rural-hospital-lis-referral-network.md)
 
 **Deployment & background**
@@ -492,6 +495,7 @@ Regulatory statements above are summarised from the issuing bodies; **always che
 | 2026-12-14 | Added downtime-drill design guide: four must-run scenarios, three-column script template, evaluation and corrective-action closure, five failure modes |
 | 2026-12-15 | Added EHR-maturity stage-gate guide: four evidence gates, three evidence families, six recurring findings, three sequencing rules |
 | 2026-12-16 | Added IQC out-of-control record guide: required fields, investigation-to-closure workflow, patient-result impact assessment, tamper-evident e-records |
+| 2026-12-17 | Added vendor-neutral tender specification guide: seven spec blocks, testable pass/fail wording, six exclusionary patterns, regulatory phrasing, three recurring mistakes |
 | Next | Country-specific profiles (AU, UK, US, VN, PH); worked LOINC mapping example; validation document templates |
 
 ---
