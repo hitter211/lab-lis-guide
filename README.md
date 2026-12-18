@@ -219,6 +219,7 @@ Plus the corrected-report and critical-value records in §4. A demo that cannot 
 > What the change record must show after every post-go-live update: [Change control in a LIS](docs/lis-change-control-documentation.md).
 > How to design, run and close a downtime drill — scenarios, injects, observers and CAPA closure: [Designing and running a LIS downtime drill](docs/lis-downtime-drill-design-and-evaluation.md).
 > What the IQC out-of-control record must contain and how to close it — fields, investigation workflow, patient-result impact and tamper-evident e-records: [The IQC out-of-control record](docs/iqc-out-of-control-record.md).
+> How to decide whether an outside or referral result is acceptable to report — quality and technical checks, provenance, and evidence the LIS must show: [Accepting external laboratory results](docs/accepting-external-lab-results.md).
 
 ---
 
@@ -459,6 +460,7 @@ Regulatory statements above are summarised from the issuing bodies; **always che
 - [Designing and running a LIS downtime drill: scenarios, injects, observers and CAPA closure](docs/lis-downtime-drill-design-and-evaluation.md)
 - [EHR maturity stages: a stage-gate evidence checklist for the LIS](docs/ehr-maturity-stage-gate-evidence.md)
 - [The IQC out-of-control record: what an inspector expects and how to close it](docs/iqc-out-of-control-record.md)
+- [Accepting external laboratory results: a quality and technical assessment checklist](docs/accepting-external-lab-results.md)
 
 **Evaluation & cost**
 - [RFP vendor scorecard (100 points)](docs/rfp-scorecard.md)
@@ -496,6 +498,7 @@ Regulatory statements above are summarised from the issuing bodies; **always che
 | 2026-12-15 | Added EHR-maturity stage-gate guide: four evidence gates, three evidence families, six recurring findings, three sequencing rules |
 | 2026-12-16 | Added IQC out-of-control record guide: required fields, investigation-to-closure workflow, patient-result impact assessment, tamper-evident e-records |
 | 2026-12-17 | Added vendor-neutral tender specification guide: seven spec blocks, testable pass/fail wording, six exclusionary patterns, regulatory phrasing, three recurring mistakes |
+| 2026-12-18 | Added external-result acceptance guide: quality/technical checks, FHIR provenance, four LIS evidence capabilities, five recurring findings |
 | Next | Country-specific profiles (AU, UK, US, VN, PH); worked LOINC mapping example; validation document templates |
 
 ---
