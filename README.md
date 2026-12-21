@@ -171,6 +171,8 @@ Three questions that expose weak vendors immediately:
 > Budgeting for a maturity or accreditation target? The spend concentrates in interfaces and terminology mapping, not the licence fee — see [What an EMR maturity program actually pays for](docs/emr-maturity-investment.md).
 >
 > Once the budget question is settled, the next one is evidence: what the LIS must deliver at each maturity stage gate, and which findings fail on-site review — see [EHR maturity stages: a stage-gate evidence checklist for the LIS](docs/ehr-maturity-stage-gate-evidence.md).
+>
+> Wondering whether a requirement you cannot meet can simply be skipped? Mandatory ("must-pass") and optional ("scored") criteria carry very different consequences — see [Mandatory vs Optional Requirements: what happens when a required element is missing](docs/mandatory-vs-optional-accreditation-requirements.md).
 
 ---
 
@@ -461,6 +463,7 @@ Regulatory statements above are summarised from the issuing bodies; **always che
 - [EHR maturity stages: a stage-gate evidence checklist for the LIS](docs/ehr-maturity-stage-gate-evidence.md)
 - [The IQC out-of-control record: what an inspector expects and how to close it](docs/iqc-out-of-control-record.md)
 - [Accepting external laboratory results: a quality and technical assessment checklist](docs/accepting-external-lab-results.md)
+- [Mandatory vs optional requirements: what happens when a required element is missing](docs/mandatory-vs-optional-accreditation-requirements.md)
 
 **Evaluation & cost**
 - [RFP vendor scorecard (100 points)](docs/rfp-scorecard.md)
@@ -499,6 +502,7 @@ Regulatory statements above are summarised from the issuing bodies; **always che
 | 2026-12-16 | Added IQC out-of-control record guide: required fields, investigation-to-closure workflow, patient-result impact assessment, tamper-evident e-records |
 | 2026-12-17 | Added vendor-neutral tender specification guide: seven spec blocks, testable pass/fail wording, six exclusionary patterns, regulatory phrasing, three recurring mistakes |
 | 2026-12-18 | Added external-result acceptance guide: quality/technical checks, FHIR provenance, four LIS evidence capabilities, five recurring findings |
+| 2026-12-21 | Added mandatory-vs-optional requirements guide: two criteria classes, three layers of consequences, four-step decision path, three misconceptions, five FAQ |
 | Next | Country-specific profiles (AU, UK, US, VN, PH); worked LOINC mapping example; validation document templates |
 
 ---
