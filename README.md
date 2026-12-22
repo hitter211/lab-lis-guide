@@ -144,6 +144,8 @@ For a LIS, the recurring evidence items are:
 - Backup, restore testing, and downtime / business-continuity records
 
 > ISO 15189:2022 places these under information management, record control, and pre-/post-examination process requirements; CAP inspectors ask for the same artefacts in the room. See the [Inspector evidence checklist](docs/inspector-evidence-checklist.md). To turn these into a testable tender specification, see [From clause to acceptance test: specifying a LIS that supports ISO 15189](docs/iso15189-lis-requirement-spec.md). For a phase-by-phase preparation timeline from the LIS side, see [The accreditation runway](docs/iso15189-accreditation-runway.md).
+>
+> Preparing for an approved remote or virtual assessment? Build a searchable evidence room, rehearse permissions and contingencies, and demonstrate one complete clinical pathway rather than a menu tour — see [Remote laboratory assessment readiness](docs/remote-laboratory-assessment-evidence-room.md).
 
 ---
 
@@ -464,6 +466,7 @@ Regulatory statements above are summarised from the issuing bodies; **always che
 - [The IQC out-of-control record: what an inspector expects and how to close it](docs/iqc-out-of-control-record.md)
 - [Accepting external laboratory results: a quality and technical assessment checklist](docs/accepting-external-lab-results.md)
 - [Mandatory vs optional requirements: what happens when a required element is missing](docs/mandatory-vs-optional-accreditation-requirements.md)
+- [Remote laboratory assessment readiness: build an evidence room, not a slide deck](docs/remote-laboratory-assessment-evidence-room.md)
 
 **Evaluation & cost**
 - [RFP vendor scorecard (100 points)](docs/rfp-scorecard.md)
@@ -503,6 +506,7 @@ Regulatory statements above are summarised from the issuing bodies; **always che
 | 2026-12-17 | Added vendor-neutral tender specification guide: seven spec blocks, testable pass/fail wording, six exclusionary patterns, regulatory phrasing, three recurring mistakes |
 | 2026-12-18 | Added external-result acceptance guide: quality/technical checks, FHIR provenance, four LIS evidence capabilities, five recurring findings |
 | 2026-12-21 | Added mandatory-vs-optional requirements guide: two criteria classes, three layers of consequences, four-step decision path, three misconceptions, five FAQ |
+| 2026-12-22 | Added remote-assessment readiness guide: four evidence collections, six-step live demonstration, failure-mode rehearsals, two-week plan, five FAQ |
 | Next | Country-specific profiles (AU, UK, US, VN, PH); worked LOINC mapping example; validation document templates |
 
 ---
