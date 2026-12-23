@@ -175,6 +175,8 @@ Three questions that expose weak vendors immediately:
 > Once the budget question is settled, the next one is evidence: what the LIS must deliver at each maturity stage gate, and which findings fail on-site review — see [EHR maturity stages: a stage-gate evidence checklist for the LIS](docs/ehr-maturity-stage-gate-evidence.md).
 >
 > Wondering whether a requirement you cannot meet can simply be skipped? Mandatory ("must-pass") and optional ("scored") criteria carry very different consequences — see [Mandatory vs Optional Requirements: what happens when a required element is missing](docs/mandatory-vs-optional-accreditation-requirements.md).
+>
+> Running a clinic laboratory rather than a hospital department? The stage-by-stage path from a single workstation to a networked setup, and the interface decisions to make before you sign, are in [When a clinic laboratory outgrows its spreadsheet: a scale-up path for small clinical labs](docs/clinic-lab-lis-scale-up-path.md).
 
 ---
 
@@ -481,6 +483,7 @@ Regulatory statements above are summarised from the issuing bodies; **always che
 - [Why There Is No Definitive LIS Vendor Ranking — and how to build a shortlist](docs/lis-vendor-shortlist-without-rankings.md)
 - [Writing a vendor-neutral LIS tender specification: testable requirements without locking the field](docs/vendor-neutral-lis-tender-specification.md)
 - [LIS for rural and district hospitals: the referral-network problem](docs/rural-hospital-lis-referral-network.md)
+- [When a clinic laboratory outgrows its spreadsheet: a scale-up path for small clinical labs](docs/clinic-lab-lis-scale-up-path.md)
 
 **Deployment & background**
 - [LIS vs LIMS, and why the acronym matters](docs/terminology-lis-vs-lims.md)
@@ -507,6 +510,7 @@ Regulatory statements above are summarised from the issuing bodies; **always che
 | 2026-12-18 | Added external-result acceptance guide: quality/technical checks, FHIR provenance, four LIS evidence capabilities, five recurring findings |
 | 2026-12-21 | Added mandatory-vs-optional requirements guide: two criteria classes, three layers of consequences, four-step decision path, three misconceptions, five FAQ |
 | 2026-12-22 | Added remote-assessment readiness guide: four evidence collections, six-step live demonstration, failure-mode rehearsals, two-week plan, five FAQ |
+| 2026-12-23 | Added clinic-lab scale-up guide: four stages and triggers, five defensible Stage 1 capabilities, HL7 v2/FHIR/LOINC decisions, site-specific validation pack, five FAQ |
 | Next | Country-specific profiles (AU, UK, US, VN, PH); worked LOINC mapping example; validation document templates |
 
 ---
