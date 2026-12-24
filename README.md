@@ -259,6 +259,8 @@ Plus the corrected-report and critical-value records in §4. A demo that cannot 
 > Once the bids are normalised, the next question is what to negotiate: scope baseline, payment milestones tied to acceptance, and validation priced as a line item. See [Negotiating the LIS contract: levers, payment milestones, and acceptance criteria](docs/lis-contract-negotiation-acceptance.md).
 >
 > Same features, buy or rent? A five-year cash-flow comparison of a perpetual licence against a subscription — including escalation, exit and re-validation cost — is in [Perpetual licence or subscription for a LIS: the five-year decision](docs/licence-model-perpetual-vs-subscription.md).
+>
+> > On-premise is two invoices: the vendor contract plus the facility-borne envelope (server, OS/database licensing, backup, UPS, IT time). The line-by-line buyer inventory and what belongs in the funding memo are in [The second invoice: what an on-premise LIS actually costs the laboratory](docs/on-premise-lis-second-invoice-buyer-costs.md).
 
 ---
 
@@ -476,6 +478,7 @@ Regulatory statements above are summarised from the issuing bodies; **always che
 - [Why two LIS quotes are never comparable](docs/lis-quote-comparison.md)
 - [Negotiating the LIS contract: levers, payment milestones, and acceptance criteria](docs/lis-contract-negotiation-acceptance.md)
 - [Perpetual licence or subscription for a LIS: the five-year decision](docs/licence-model-perpetual-vs-subscription.md)
+- [The second invoice: what an on-premise LIS actually costs the laboratory](docs/on-premise-lis-second-invoice-buyer-costs.md)
 - [Buying a LIS for a small or community laboratory](docs/small-lab-lis-procurement.md)
 - [What an EMR maturity program actually pays for](docs/emr-maturity-investment.md)
 - [Open-source LIS landscape](docs/open-source-lis-landscape.md)
@@ -511,6 +514,7 @@ Regulatory statements above are summarised from the issuing bodies; **always che
 | 2026-12-21 | Added mandatory-vs-optional requirements guide: two criteria classes, three layers of consequences, four-step decision path, three misconceptions, five FAQ |
 | 2026-12-22 | Added remote-assessment readiness guide: four evidence collections, six-step live demonstration, failure-mode rehearsals, two-week plan, five FAQ |
 | 2026-12-23 | Added clinic-lab scale-up guide: four stages and triggers, five defensible Stage 1 capabilities, HL7 v2/FHIR/LOINC decisions, site-specific validation pack, five FAQ |
+| 2026-12-24 | Added on-premise second-invoice guide: vendor vs facility envelope, eight-line quote split, three footprints, local evidence obligations, five funding-memo omissions, four contract sentences |
 | Next | Country-specific profiles (AU, UK, US, VN, PH); worked LOINC mapping example; validation document templates |
 
 ---
