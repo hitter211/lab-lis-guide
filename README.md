@@ -325,6 +325,8 @@ Do not score a demo. Score evidence. Weights below reflect what actually fails i
 > Why there is no defensible "top LIS vendors" list, and how to build a shortlist that survives a procurement review, see [Why There Is No Definitive LIS Vendor Ranking](docs/lis-vendor-shortlist-without-rankings.md).
 >
 > Before you score anything, the specification itself decides who can compete: seven blocks, testable pass/fail wording, and six exclusionary patterns to avoid — see [Writing a Vendor-Neutral LIS Tender Specification](docs/vendor-neutral-lis-tender-specification.md).
+>
+> A demonstration is a sales artefact, not a validation record. To turn a free demo or trial into usable evidence — four inputs, a 60-minute script, an exit checklist and POC deliverables under CLIA/CAP/ISO 15189 — see [Running a laboratory information system demo that actually tests something](docs/lis-demo-and-proof-of-concept-checklist.md).
 
 ---
 
@@ -487,6 +489,7 @@ Regulatory statements above are summarised from the issuing bodies; **always che
 - [Writing a vendor-neutral LIS tender specification: testable requirements without locking the field](docs/vendor-neutral-lis-tender-specification.md)
 - [LIS for rural and district hospitals: the referral-network problem](docs/rural-hospital-lis-referral-network.md)
 - [When a clinic laboratory outgrows its spreadsheet: a scale-up path for small clinical labs](docs/clinic-lab-lis-scale-up-path.md)
+- [Running a laboratory information system demo that actually tests something: a buyer's proof-of-concept checklist](docs/lis-demo-and-proof-of-concept-checklist.md)
 
 **Deployment & background**
 - [LIS vs LIMS, and why the acronym matters](docs/terminology-lis-vs-lims.md)
@@ -515,6 +518,7 @@ Regulatory statements above are summarised from the issuing bodies; **always che
 | 2026-12-22 | Added remote-assessment readiness guide: four evidence collections, six-step live demonstration, failure-mode rehearsals, two-week plan, five FAQ |
 | 2026-12-23 | Added clinic-lab scale-up guide: four stages and triggers, five defensible Stage 1 capabilities, HL7 v2/FHIR/LOINC decisions, site-specific validation pack, five FAQ |
 | 2026-12-24 | Added on-premise second-invoice guide: vendor vs facility envelope, eight-line quote split, three footprints, local evidence obligations, five funding-memo omissions, four contract sentences |
+| 2026-12-25 | Added demo and proof-of-concept guide: demo vs validation, four preparation inputs, 60-minute script, POC escalation, exit checklist and deliverables, five FAQ |
 | Next | Country-specific profiles (AU, UK, US, VN, PH); worked LOINC mapping example; validation document templates |
 
 ---
