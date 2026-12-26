@@ -261,6 +261,8 @@ Plus the corrected-report and critical-value records in §4. A demo that cannot 
 > Same features, buy or rent? A five-year cash-flow comparison of a perpetual licence against a subscription — including escalation, exit and re-validation cost — is in [Perpetual licence or subscription for a LIS: the five-year decision](docs/licence-model-perpetual-vs-subscription.md).
 >
 > > On-premise is two invoices: the vendor contract plus the facility-borne envelope (server, OS/database licensing, backup, UPS, IT time). The line-by-line buyer inventory and what belongs in the funding memo are in [The second invoice: what an on-premise LIS actually costs the laboratory](docs/on-premise-lis-second-invoice-buyer-costs.md).
+> >
+> > Before comparing "complete system" offers, define the unit of scope itself: eight capability blocks, three interface termination points, and who authors validation under CLIA/CAP/ISO 15189 — see [What "One Complete LIS" Actually Includes: A Scope Bill of Materials for Accredited Laboratories](docs/complete-lis-package-scope-bill-of-materials.md).
 
 ---
 
@@ -490,6 +492,7 @@ Regulatory statements above are summarised from the issuing bodies; **always che
 - [LIS for rural and district hospitals: the referral-network problem](docs/rural-hospital-lis-referral-network.md)
 - [When a clinic laboratory outgrows its spreadsheet: a scale-up path for small clinical labs](docs/clinic-lab-lis-scale-up-path.md)
 - [Running a laboratory information system demo that actually tests something: a buyer's proof-of-concept checklist](docs/lis-demo-and-proof-of-concept-checklist.md)
+- [What "One Complete LIS" Actually Includes: A Scope Bill of Materials for Accredited Laboratories](docs/complete-lis-package-scope-bill-of-materials.md)
 
 **Deployment & background**
 - [LIS vs LIMS, and why the acronym matters](docs/terminology-lis-vs-lims.md)
@@ -519,6 +522,7 @@ Regulatory statements above are summarised from the issuing bodies; **always che
 | 2026-12-23 | Added clinic-lab scale-up guide: four stages and triggers, five defensible Stage 1 capabilities, HL7 v2/FHIR/LOINC decisions, site-specific validation pack, five FAQ |
 | 2026-12-24 | Added on-premise second-invoice guide: vendor vs facility envelope, eight-line quote split, three footprints, local evidence obligations, five funding-memo omissions, four contract sentences |
 | 2026-12-25 | Added demo and proof-of-concept guide: demo vs validation, four preparation inputs, 60-minute script, POC escalation, exit checklist and deliverables, five FAQ |
+| 2026-12-26 | Added complete-package scope guide: eight capability blocks, three interface termination points, validation ownership, three scope footprints, five FAQ |
 | Next | Country-specific profiles (AU, UK, US, VN, PH); worked LOINC mapping example; validation document templates |
 
 ---
