@@ -177,6 +177,8 @@ Three questions that expose weak vendors immediately:
 > Wondering whether a requirement you cannot meet can simply be skipped? Mandatory ("must-pass") and optional ("scored") criteria carry very different consequences — see [Mandatory vs Optional Requirements: what happens when a required element is missing](docs/mandatory-vs-optional-accreditation-requirements.md).
 >
 > Running a clinic laboratory rather than a hospital department? The stage-by-stage path from a single workstation to a networked setup, and the interface decisions to make before you sign, are in [When a clinic laboratory outgrows its spreadsheet: a scale-up path for small clinical labs](docs/clinic-lab-lis-scale-up-path.md).
+>
+> Sizing a 100–500 bed hospital laboratory instead? Calculate the tier from measured workload and bidirectional analyser count, then map it to tier-specific validation evidence — see [Sizing a Mid-Size Hospital LIS by Workload and Interface Count](docs/mid-size-hospital-lis-tier-model.md).
 
 ---
 
@@ -493,6 +495,7 @@ Regulatory statements above are summarised from the issuing bodies; **always che
 - [When a clinic laboratory outgrows its spreadsheet: a scale-up path for small clinical labs](docs/clinic-lab-lis-scale-up-path.md)
 - [Running a laboratory information system demo that actually tests something: a buyer's proof-of-concept checklist](docs/lis-demo-and-proof-of-concept-checklist.md)
 - [What "One Complete LIS" Actually Includes: A Scope Bill of Materials for Accredited Laboratories](docs/complete-lis-package-scope-bill-of-materials.md)
+- [Sizing a Mid-Size Hospital LIS by Workload and Interface Count: A Three-Tier Specification Model](docs/mid-size-hospital-lis-tier-model.md)
 
 **Deployment & background**
 - [LIS vs LIMS, and why the acronym matters](docs/terminology-lis-vs-lims.md)
@@ -523,6 +526,7 @@ Regulatory statements above are summarised from the issuing bodies; **always che
 | 2026-12-24 | Added on-premise second-invoice guide: vendor vs facility envelope, eight-line quote split, three footprints, local evidence obligations, five funding-memo omissions, four contract sentences |
 | 2026-12-25 | Added demo and proof-of-concept guide: demo vs validation, four preparation inputs, 60-minute script, POC escalation, exit checklist and deliverables, five FAQ |
 | 2026-12-26 | Added complete-package scope guide: eight capability blocks, three interface termination points, validation ownership, three scope footprints, five FAQ |
+| 2026-12-29 | Added mid-size hospital sizing guide: four workload/interface inputs, three specification tiers, tier-specific validation evidence and five interface acceptance tests |
 | Next | Country-specific profiles (AU, UK, US, VN, PH); worked LOINC mapping example; validation document templates |
 
 ---
