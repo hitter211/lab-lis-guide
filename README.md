@@ -228,6 +228,7 @@ Plus the corrected-report and critical-value records in §4. A demo that cannot 
 > How to design, run and close a downtime drill — scenarios, injects, observers and CAPA closure: [Designing and running a LIS downtime drill](docs/lis-downtime-drill-design-and-evaluation.md).
 > What the IQC out-of-control record must contain and how to close it — fields, investigation workflow, patient-result impact and tamper-evident e-records: [The IQC out-of-control record](docs/iqc-out-of-control-record.md).
 > How to decide whether an outside or referral result is acceptable to report — quality and technical checks, provenance, and evidence the LIS must show: [Accepting external laboratory results](docs/accepting-external-lab-results.md).
+> How to close the critical-result loop across the LIS and the EHR — six stages, ten register fields, and five validation tests: [Closing the critical-result loop in a LIS](docs/critical-result-closed-loop.md).
 
 ---
 
@@ -477,6 +478,7 @@ Regulatory statements above are summarised from the issuing bodies; **always che
 - [Accepting external laboratory results: a quality and technical assessment checklist](docs/accepting-external-lab-results.md)
 - [Mandatory vs optional requirements: what happens when a required element is missing](docs/mandatory-vs-optional-accreditation-requirements.md)
 - [Remote laboratory assessment readiness: build an evidence room, not a slide deck](docs/remote-laboratory-assessment-evidence-room.md)
+- [Closing the critical-result loop in a LIS: six stages, ten register fields and five validation tests](docs/critical-result-closed-loop.md)
 
 **Evaluation & cost**
 - [RFP vendor scorecard (100 points)](docs/rfp-scorecard.md)
@@ -527,6 +529,7 @@ Regulatory statements above are summarised from the issuing bodies; **always che
 | 2026-12-25 | Added demo and proof-of-concept guide: demo vs validation, four preparation inputs, 60-minute script, POC escalation, exit checklist and deliverables, five FAQ |
 | 2026-12-26 | Added complete-package scope guide: eight capability blocks, three interface termination points, validation ownership, three scope footprints, five FAQ |
 | 2026-12-29 | Added mid-size hospital sizing guide: four workload/interface inputs, three specification tiers, tier-specific validation evidence and five interface acceptance tests |
+| 2026-12-30 | Added critical-result closed-loop guide: six stages, ten register fields, protocol ACK vs human acknowledgement, FHIR/v2 modelling, five validation tests |
 | Next | Country-specific profiles (AU, UK, US, VN, PH); worked LOINC mapping example; validation document templates |
 
 ---
