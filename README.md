@@ -402,7 +402,7 @@ It should be a contract clause, not a hope: full structured export including cod
 
 This is a **selection guide, not an open-source project**. Publishing half-finished code would invite people to assume they can pick it up and run it — which is not how clinical systems are deployed.
 
-That does not mean there is no technical substance. You can tell whether a team has actually built one of these by whether it can explain the details: how an ASTM frame is parsed, how a QC failure blocks result release, how a corrected report preserves its original value. Those specifics are being written into `docs/` over time. If you want to see the system itself, ask for a 15-minute remote demonstration using synthetic data — no real patient information.
+That does not mean there is no technical substance. You can tell whether a team has actually built one of these by whether it can explain the details: how an ASTM frame is parsed, how a QC failure blocks result release, how a corrected report preserves its original value. Those specifics are being written into `docs/` over time. If you want to see the system itself, ask for a 15-minute remote demonstration using synthetic data — no real patient information. If you are evaluating a codebase from another source, start with [Evaluating laboratory information system source code: a due-diligence checklist](docs/lis-source-code-due-diligence.md) — a download is not a licence, and a build is not a validated system.
 
 ---
 
@@ -498,6 +498,7 @@ Regulatory statements above are summarised from the issuing bodies; **always che
 - [Running a laboratory information system demo that actually tests something: a buyer's proof-of-concept checklist](docs/lis-demo-and-proof-of-concept-checklist.md)
 - [What "One Complete LIS" Actually Includes: A Scope Bill of Materials for Accredited Laboratories](docs/complete-lis-package-scope-bill-of-materials.md)
 - [Sizing a Mid-Size Hospital LIS by Workload and Interface Count: A Three-Tier Specification Model](docs/mid-size-hospital-lis-tier-model.md)
+- [Evaluating Laboratory Information System Source Code: A Due-Diligence Checklist Before You Accept a Download](docs/lis-source-code-due-diligence.md)
 
 **Deployment & background**
 - [LIS vs LIMS, and why the acronym matters](docs/terminology-lis-vs-lims.md)
@@ -530,6 +531,7 @@ Regulatory statements above are summarised from the issuing bodies; **always che
 | 2026-12-26 | Added complete-package scope guide: eight capability blocks, three interface termination points, validation ownership, three scope footprints, five FAQ |
 | 2026-12-29 | Added mid-size hospital sizing guide: four workload/interface inputs, three specification tiers, tier-specific validation evidence and five interface acceptance tests |
 | 2026-12-30 | Added critical-result closed-loop guide: six stages, ten register fields, protocol ACK vs human acknowledgement, FHIR/v2 modelling, five validation tests |
+| 2026-12-31 | Added source-code due-diligence guide: three categories of download, seven pre-acceptance checks, validation ownership, interoperability in code, five FAQ |
 | Next | Country-specific profiles (AU, UK, US, VN, PH); worked LOINC mapping example; validation document templates |
 
 ---
